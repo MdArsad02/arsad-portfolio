@@ -1,0 +1,134 @@
+
+.about {
+  padding: 100px 30px;
+  background: #ffffff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Section Heading */
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-subtitle {
+  color: #399b78;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.about-heading h2 {
+  font-size: 40px;
+  color: #142b24;
+  font-weight: 800;
+}
+
+/* About Content */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-text h3 {
+  color: #142b24;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* Download Button */
+
+.about-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 25px;
+  background: #142b24;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+  background: #399b78;
+  transform: translateY(-3px);
+}
+
+/* Education Cards */
+
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail-card {
+  padding: 25px;
+  background: #f7faf8;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.detail-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(20, 43, 36, 0.08);
+}
+
+.detail-card span {
+  color: #399b78;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-card h4 {
+  color: #142b24;
+  font-size: 19px;
+  margin: 10px 0;
+}
+
+.detail-card p {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about {
+    padding: 70px 20px;
+  }
+
+  .about-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-text h3 {
+    font-size: 22px;
+  }
+}

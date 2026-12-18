@@ -1,0 +1,133 @@
+
+.projects {
+  padding: 100px 30px;
+  background: #ffffff;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Heading */
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.projects-heading h2 {
+  font-size: 40px;
+  color: #142b24;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.projects-heading > p:last-child {
+  color: #666666;
+  font-size: 16px;
+}
+
+/* Projects Grid */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.project-card {
+  background: #f7faf8;
+  border: 1px solid #eeeeee;
+  border-radius: 15px;
+  padding: 35px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(20, 43, 36, 0.09);
+  border-color: #399b78;
+}
+
+/* Project Number */
+
+.project-number {
+  color: #399b78;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* Project Details */
+
+.project-card h3 {
+  color: #142b24;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.project-description {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.8;
+  min-height: 110px;
+}
+
+/* Technologies */
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.project-tech span {
+  background: #e8f2ed;
+  color: #399b78;
+  padding: 7px 13px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* GitHub Link */
+
+.project-link {
+  display: inline-block;
+  color: #142b24;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.project-link:hover {
+  color: #399b78;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 70px 20px;
+  }
+
+  .projects-heading h2 {
+    font-size: 32px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .project-description {
+    min-height: auto;
+  }
+}
